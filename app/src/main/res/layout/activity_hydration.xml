@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="#C57090"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HydrationActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hydration "
+            android:textSize="25sp"
+            android:background="@drawable/shape"
+            android:padding="10dp"
+            android:textAlignment="center"
+            android:textStyle="bold"
+            android:textColor="#566"/>
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:src="@drawable/hyd"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hydration \n\Drink atleast 8 glasses of water per day.\n\n1.Take your water with supplements.\n\n2.Drink water immediately you wake up.\n\n3 Always drink boiled water\n\n4 If you cannot access boiled water ,drink the purified one.\n\n5.Drinking water improves fiber and roughage in the body\n\n6Water definitely helps in digestion\n\n7Water boosts energy levels in the body\n\n8Helps to regulate temperature\n\n9You can add lemon,cucumber and mint to pop up the taste if boring\n\#HEALTHISWEALTH"
+            android:textSize="16sp"
+            android:padding="16dp" />
+
+
+    </LinearLayout>
+
+
+</ScrollView>
